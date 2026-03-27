@@ -14,7 +14,7 @@
     "@clerk/themes": "^2.1.27",
     "@coinbase/coinbase-sdk": "^0.4.0",
     "@tanstack/react-query": "^5.55.2",
-    "axios": "^1.7.7",
+    "axios": "^1.12.0",
     "framer-motion": "^11.5.4",
     "qrcode.react": "^4.0.1",
     "react": "^18.3.1",
@@ -35,7 +35,7 @@
     "sass": "^1.78.0",
     "typescript": "^5.5.3",
     "typescript-eslint": "^8.0.1",
-    "vite": "^5.4.1",
+    "vite": "^5.4.21",
     "vite-plugin-node-polyfills": "^0.22.0"
   }
 }
